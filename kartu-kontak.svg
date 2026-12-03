@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <rect width="640" height="240" rx="10" fill="#eaf3fc"/>
+  <rect x="70" y="48" width="190" height="144" rx="10" fill="#ffffff" stroke="#9ab3cf" stroke-width="2"/>
+  <path d="M70 62 L165 124 L260 62" fill="none" stroke="#0067c0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="242" cy="64" r="14" fill="#107c10"/>
+  <path d="M236 64 L240 68 L249 59" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="300" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#0067c0">Terhubung &amp; Terverifikasi</text>
+  <text x="300" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c3e50">Relative path antarhalaman aktif</text>
+  <text x="300" y="158" font-family="Consolas, monospace" font-size="13" fill="#5f5f5f">assets/kartu-kontak.svg</text>
+</svg>
